@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymentcetch",
+        "uuid": 3210893,
+        "checksum": "cklfni"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
